@@ -41,3 +41,5 @@ Another important task is to understand and sketch out the whole blink pipe, whi
  4. Discussing the main reason behind the chanlocs and reref functions? in other words, Why do we need to define channel locations and why do we need a reference? (my current answers to these questions are probably not so correct. I also try to have a recap on EEG signal and its characteristics by Monday)
  5. Do we need a filter **before** we feed the EEG signal into blink2event function? or only we need a filter **after** executing blink2event function?
  6. A brief report on my understanding of the second task will be given and most probably there will be questions regarding the steps and alternatives mentioned above. (second task = understanding and sketching out the whole blink pipe)
+
+
