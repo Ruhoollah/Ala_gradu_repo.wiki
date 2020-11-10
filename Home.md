@@ -26,7 +26,7 @@ Can Ala actually propose an improvement here? It might be that this line of inqu
 Another important task is to understand and sketch out the whole blink pipe, which has these steps:
   1.Derive time-domain feature F
   2.Do time-domain classification of F = blink V not-blink
-  3.Use the EMD technique to obtain blink IC
+  3.Use the (empirical mode decomposition) EMD technique to obtain blink IC
   4.Compare data-derived ICs to blink IC. This step has 2 alternatives:
      a.take the 1 most-similar IC
      b.check each IC, in turn, to see how its removal affects the blink ERP (attached in email as resultant figures) 
